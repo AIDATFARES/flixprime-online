@@ -1,0 +1,54 @@
+/* FlixPrime design tokens: deep teal night, solid coral main with a pale gold accent, 4-10px corners */
+:root {
+  --bg: #0c1a1c;
+  --bg-2: #112326;
+  --bg-3: #172e31;
+  --panel: #172e31;
+  --panel-2: #1d363a;
+  --surface: rgba(23, 46, 49, 0.6);
+  --surface-2: rgba(29, 54, 58, 0.65);
+  --border: rgba(190, 225, 225, 0.12);
+  --border-strong: rgba(190, 225, 225, 0.24);
+
+  --text: #eef5f4;
+  --text-2: #c7d8d6;
+  --muted: #9db3b1;
+
+  --c1: #ff6f5e;        /* coral */
+  --c1-deep: #b5412f;
+  --c2: #e9d9a8;        /* pale gold */
+  --c3: #f1e8c6;        /* soft cream */
+  --c3-soft: #f7f0d8;
+  --ink: #1d0b08;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #ff6f5e;
+  --grad-warm: #ff6f5e;
+  --grad-text: linear-gradient(#ffa99d, #ffa99d);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 7px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

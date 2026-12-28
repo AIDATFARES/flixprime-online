@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#ff6f5e"/>
+  <path d="M18 14h10v36H18z M18 14h30v9H18z M18 28h22v8H18z" fill="#1d0b08"/>
+  <path d="M38 40l13 7.5-13 7.5z" fill="#e9d9a8" stroke="#ff6f5e" stroke-width="2" stroke-linejoin="round"/></g>
+  <text x="76" y="43" font-family="Epilogue, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#eef5f4">Flix</text>
+  <rect x="140" y="16" width="76" height="34" rx="8" fill="#e9d9a8"/>
+  <text x="178" y="40" text-anchor="middle" font-family="Epilogue, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0c1a1c">Prime</text>
+</svg>

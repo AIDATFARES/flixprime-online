@@ -1,0 +1,21 @@
+# FlixPrime (flixprime.online): SEO research and keyword plan
+
+## Brand spelling research (done before building)
+- brand-check.mjs (flixprime, flixprime-tv): flixprime.tv resolves to an unrelated gambling page; flixprime.com / .co / .net time out or fail SSL; flixprimeiptv.*, flixprimetv.*, flixprime-iptv.*, getflixprime.* do not exist.
+- Web searches "flixprime IPTV" and "flix prime iptv subscription": no IPTV seller or company writes "FlixPrime" or "Flix Prime". Near matches are different products: "Flix IPTV" (an M3U player app) and "Prime IPTV" (a player app on the App Store); both state they provide no content and are not the same name. No trademark stop; nothing is imitated and no link is claimed.
+- Decision: nobody uses the name, so the domain's joined form is the main spelling: **FlixPrime** (logo "Flix" + "Prime" pill, title, H1, qa-check brand).
+- Variants people may type: Flix Prime, FlixPrime IPTV, Flix Prime IPTV, Flix Prime TV, flixprime.online. Used in the schema alternateName, the FAQ question "Should I type FlixPrime or Flix Prime?", the About page lead, the buying guide and natural body sentences (never as bracketed lists).
+
+## Sites and patterns studied (generic queries "iptv subscription" / "best iptv service", Dec 28 2026)
+The "best iptv subscription 2027 free trial" SERP is mostly affiliate roundups (softwaretestinghelp, indiehackers, slideshare lists naming FreeGo TV, Tivi-Live, BexyTV, GreatestIPTV; free trials of 24 hours are the norm). Five seller sites opened (page text as fetched; meta descriptions were not exposed):
+- legioniptv.com: title "LEGION IPTV – Live Sport, Films & Series in HD and 4K"; H1 "LEGION IPTV: live sport, films and series on every screen"; H2s "Live sport, films and series in one place", "Why viewers choose LEGION IPTV", "Three steps to your first channel", "LEGION IPTV plans with nothing hidden", "Watch LEGION on any screen", "Questions about LEGION IPTV". Repeats: brand + IPTV, HD and 4K, screens, plans.
+- nobiptv.org: title "NOBIPTV | #1 Top IPTV Service in USA, Europe & Canada" (single page text only). Repeats: #1, IPTV service, USA / Europe / Canada.
+- kilotv-iptv.com: title "Kilotv IPTV – The #1 IPTV Subscription in The World"; H1 "Why Choose Kilotv IPTV? – Your Trusted IPTV Provider Worldwide"; H2s "Watch 4K Sports & Movies with Kilotv IPTV", "Kilotv IPTV Works on All Your Favorite Devices", "Kilotv IPTV Pricing Plans", "How to Subscribe to Kilotv IPTV in 3 Simple Steps", "24/7 Kilotv Support", "Watch Live Football & Sports in 4K". Repeats: IPTV, subscription, channels, 4K, sports, pricing.
+- sacotv.com: title "Premium IPTV Service — 20,000+ Channels, 60,000+ Movies | SACOTV"; H1 "Best IPTV Service that actually has it all."; H2s about simple prices, "Try it on your own TV before you pay a cent", reviews, support. Repeats: IPTV, channels, 4K / Full HD, 24-hour free test.
+- iptvkova.net: title "IPTVKova | Best IPTV Service and Subscription Provider"; H1 "IPTV Kova. Your world of entertainment."; H2s "Your entertainment. Your plan.", "One experience. All your devices.", "Three steps to your next movie night.", "Your questions. Straight answers.". Repeats: IPTV, plans, live, devices/screens, movies, trial, 4K.
+- What I took from them (in my own words): brand first, "best IPTV service" or "IPTV subscription" next to the brand, channel counts, 4K, a free-trial hook; H2s on live sport + films, devices, three steps, plans, questions. FlixPrime's titles/H1/H2s keep those ideas but use their own sentences.
+
+## Keywords
+- Primary: FlixPrime IPTV, best IPTV service 2027, best IPTV subscription, IPTV subscription, 4K IPTV, IPTV free trial.
+- Secondary: 50,000+ channels, 200,000+ VOD, IPTV for USA / Canada / Europe, IPTV EPG guide, Xtream Codes IPTV, M3U IPTV, install IPTV on Firestick / Samsung / LG, IPTV reseller panel, stop IPTV freezing.
+- Where: home title "FlixPrime – Best IPTV Service 2027, 4K & Free Trial" + meta (50,000+ channels, 200,000+ VOD, best IPTV subscription); H1 "FlixPrime IPTV: every match, film and series on one subscription"; pricing/channels/devices/guides titles each in their own pattern; blog "IPTV buying guide" (9 checks) and "stop IPTV freezing"; FAQ and About for the spelling variants.
